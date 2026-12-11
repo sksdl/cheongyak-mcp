@@ -1,0 +1,166 @@
+[
+  {
+    "n": 1,
+    "title": "서울 사는 맞벌이 부부, 가점을 높게 적을 뻔한 경우",
+    "say": "서울 강동구에 사는 39살이고 결혼했어. 아이 둘에 어머니랑 같이 산 지 2년 됐어. 내 가점 69점인 것 같은데 어디 넣을 수 있어?",
+    "as_of": null,
+    "profile": {
+      "birth": "1987-03-14",
+      "married": true,
+      "marriage_date": "2014-05-10",
+      "householder": true,
+      "residence": {
+        "sido": "서울",
+        "sigungu": "강동구",
+        "since": "2018-09-01"
+      },
+      "homes_owned": 0,
+      "homeless_since": null,
+      "account": {
+        "open_date": "2012-06-20",
+        "payments": 160,
+        "recognized_amount": 16000000
+      },
+      "spouse_account_open": "2016-02-01",
+      "dependents": [
+        {
+          "relation": "배우자"
+        },
+        {
+          "relation": "자녀",
+          "birth": "2016-08-02"
+        },
+        {
+          "relation": "자녀",
+          "birth": "2019-11-23"
+        },
+        {
+          "relation": "모",
+          "same_registry_since": "2024-11-15",
+          "homeless": true
+        }
+      ],
+      "wins": [],
+      "household_applicants": 1,
+      "claimed_score": 69,
+      "prefs": {
+        "regions": [
+          "서울",
+          "경기"
+        ],
+        "sizes": [
+          "le60",
+          "le85"
+        ],
+        "max_price": 1600000000
+      },
+      "income_monthly": 9500000,
+      "dual_income": true,
+      "real_estate": 0,
+      "tax_years": 12,
+      "ever_owned": false
+    }
+  },
+  {
+    "n": 2,
+    "title": "부산 사는 31살 1인 가구, 추첨에 기대야 하는 경우",
+    "say": "부산 연제구 사는 31살 미혼이고 통장은 3년 됐어. 가점은 낮을 텐데 될 만한 데 있어?",
+    "as_of": null,
+    "profile": {
+      "birth": "1995-07-02",
+      "married": false,
+      "householder": true,
+      "residence": {
+        "sido": "부산",
+        "sigungu": "연제구",
+        "since": "2021-03-02"
+      },
+      "homes_owned": 0,
+      "homeless_since": null,
+      "account": {
+        "open_date": "2023-09-11",
+        "payments": 39,
+        "recognized_amount": 3900000
+      },
+      "dependents": [],
+      "wins": [],
+      "household_applicants": 1,
+      "prefs": {
+        "regions": [
+          "부산",
+          "경남",
+          "울산"
+        ],
+        "sizes": [
+          "le60",
+          "le85"
+        ],
+        "max_price": 700000000
+      },
+      "income_monthly": 3600000,
+      "dual_income": false,
+      "real_estate": 0,
+      "tax_years": 7,
+      "ever_owned": false
+    }
+  },
+  {
+    "n": 3,
+    "title": "대전 신혼부부(임신 중), 부부가 둘 다 넣으려는 경우",
+    "say": "대전 유성구 사는 신혼부부야. 아내가 임신 중이고, 아내랑 나랑 각자 넣으면 기회가 두 번 아니야? 같은 세대인 아버지가 4년 전에 당첨된 적 있어.",
+    "as_of": null,
+    "profile": {
+      "birth": "1992-01-20",
+      "married": true,
+      "marriage_date": "2024-04-06",
+      "householder": true,
+      "residence": {
+        "sido": "대전",
+        "sigungu": "유성구",
+        "since": "2024-04-06"
+      },
+      "homes_owned": 0,
+      "homeless_since": null,
+      "account": {
+        "open_date": "2019-03-04",
+        "payments": 80,
+        "recognized_amount": 6000000
+      },
+      "spouse_account_open": "2020-07-01",
+      "dependents": [
+        {
+          "relation": "배우자"
+        },
+        {
+          "relation": "태아"
+        }
+      ],
+      "wins": [
+        {
+          "date": "2022-10-14",
+          "who": "부(같은 세대)",
+          "regulated": false,
+          "price_cap": false
+        }
+      ],
+      "household_applicants": 2,
+      "prefs": {
+        "regions": [
+          "대전",
+          "세종",
+          "충남"
+        ],
+        "sizes": [
+          "le60",
+          "le85"
+        ],
+        "max_price": 900000000
+      },
+      "income_monthly": 7200000,
+      "dual_income": true,
+      "real_estate": 0,
+      "tax_years": 6,
+      "ever_owned": false
+    }
+  }
+]
